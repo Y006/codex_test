@@ -1,0 +1,13 @@
+Host demo-local
+    HostName 127.0.0.1
+    User demo
+    Port 22
+    IdentityFile ./demo_ssh/id_demo
+    IdentitiesOnly yes
+
+Host demo-server
+    HostName 192.168.56.10
+    User ubuntu
+    Port 2222
+    IdentityFile ./demo_ssh/id_demo
+    IdentitiesOnly yes

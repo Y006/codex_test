@@ -1,0 +1,6 @@
+# 示例备份文件
+Host backup-demo
+    HostName 10.0.0.10
+    User root
+    Port 22
+    IdentityFile ./demo_ssh/id_demo
